@@ -11,7 +11,11 @@ const CATEGORY_CONFIG = {
   activity: { emoji: '🏄', label: '액티비티', color: '#2da870', bg: '#d4f5e7' },
   transport: { emoji: '🚌', label: '이동', color: '#8a7d68', bg: '#f0ebe0' },
   stay: { emoji: '🏨', label: '숙소', color: '#7b5ea7', bg: '#ede8f5' },
-}
+} satisfies Record<string, { emoji: string; label: string; color: string; bg: string }>
+
+// AI가 6개 카테고리 중 정확히 일치하지 않는 값을 응답하면(오타·새 카테고리 등)
+// CATEGORY_CONFIG[place.category]가 undefined가 되어 화면이 통째로 죽는 걸 막는 기본값.
+const DEFAULT_CATEGORY_CONFIG = { emoji: '📍', label: '기타', color: '#8a7d68', bg: '#f0ebe0' }
 
 const TIME_BLOCKS = [
   { key: 'morning', label: '오전', icon: '🌅', range: '09:00–12:00' },
@@ -227,7 +231,7 @@ export default function ResultScreen({
 }
 
 function PlaceCardItem({ place, delay }: { place: PlaceCard; delay: number }) {
-  const cfg = CATEGORY_CONFIG[place.category]
+  const cfg = CATEGORY_CONFIG[place.category] ?? DEFAULT_CATEGORY_CONFIG
   return (
     <div
       className="rounded-2xl p-4 animate-fade-in-up"
