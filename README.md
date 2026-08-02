@@ -1,4 +1,5 @@
 # AI 국내 여행 플래너
+https://ai-travel-planner-nu-murex.vercel.app/
 
 ## 1. 프로젝트 소개
 
