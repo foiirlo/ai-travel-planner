@@ -129,17 +129,21 @@ public/fonts/                # 자체 호스팅 폰트 파일
 전체 기록은 → [`docs/AI-LOG.md`](docs/AI-LOG.md)
 
 ## 7. 스크린샷 / 데모
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/be45d439-c472-483f-b6da-1ce10247a77e" width="32%" />
+  <img src="https://github.com/user-attachments/assets/a7d7c2f8-a6ad-44a5-8c92-451786eb341a" width="32%" />
+  <img src="https://github.com/user-attachments/assets/cbe41a63-dd5a-475c-8865-6dabf34e5968" width="32%" />
+</p>
 
-<!-- 아래 자리에 캡처한 이미지를 넣는다. 예: ![입력 화면](docs/screenshots/input.png) -->
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/db5e4df1-fc48-42cd-bd9a-a1d03c1ac135" width="32%" />
+  <img src="https://github.com/user-attachments/assets/f1d94269-c570-4e30-bdcc-4b56cad72d85" width="32%" />
+  <img src="https://github.com/user-attachments/assets/1bf3d861-8942-43f3-a76a-d38a43e4c7dc" width="32%" />
+</p>
 
-**입력 화면**
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bbd2a15b-aea8-46a6-b4ac-cdc2c092278a" width="32%" />
+  <img src="https://github.com/user-attachments/assets/8d86d16d-8e34-4bad-af31-39636f61613a" width="32%" />
+  <img src="https://github.com/user-attachments/assets/1f3f5885-105c-42e9-a644-e66354b49d38" width="32%" />
+</p>
 
-<!-- ![입력 화면](docs/screenshots/input.png) -->
-
-**결과 화면**
-
-<!-- ![결과 화면](docs/screenshots/result.png) -->
-
-**MBTI 여행 스타일 매칭**
-
-<!-- ![MBTI 모달](docs/screenshots/mbti-modal.png) -->
