@@ -1,0 +1,264 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap');
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'NanumSquareNeo';
+  src: url('/fonts/NanumSquareNeo/NanumSquareNeo-aLt.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'NanumSquareNeo';
+  src: url('/fonts/NanumSquareNeo/NanumSquareNeo-bRg.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'NanumSquareNeo';
+  src: url('/fonts/NanumSquareNeo/NanumSquareNeo-cBd.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'NanumSquareNeo';
+  src: url('/fonts/NanumSquareNeo/NanumSquareNeo-dEb.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'NanumSquareNeo';
+  src: url('/fonts/NanumSquareNeo/NanumSquareNeo-eHv.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme inline {
+  --font-sans: 'NanumSquareNeo', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+  --font-mono: 'DM Mono', 'Courier New', monospace;
+
+  --color-bg: #F7F5F1;
+  --color-surface: #FFFFFF;
+  --color-border: #E2DED8;
+  --color-border-strong: #C9C4BC;
+  --color-text: #1F2937;
+  --color-text-sub: #6B7280;
+  --color-text-muted: #9CA3AF;
+  --color-green: #2A6F5C;
+  --color-green-light: #EAF3F0;
+  --color-green-mid: #B8D9D2;
+  --color-mustard: #E8B04B;
+  --color-mustard-light: #FDF3E0;
+  --color-mustard-dark: #C9932A;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #F7F5F1;
+  color: #1F2937;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Scrollbars */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #C9C4BC; border-radius: 2px; }
+
+/* Animations */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes shimmer {
+  0%   { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes pulse-scale {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50%       { transform: scale(0.85); opacity: 0.5; }
+}
+@keyframes progress-fill {
+  from { width: 0%; }
+  to   { width: var(--target-w); }
+}
+
+.animate-fade-up   { animation: fade-up 0.4s ease-out both; }
+.animate-fade-in   { animation: fade-in 0.3s ease-out both; }
+.animate-spin-slow { animation: spin 2.4s linear infinite; }
+.animate-pulse-dot { animation: pulse-scale 1.6s ease-in-out infinite; }
+
+/* Shimmer skeleton */
+.skeleton {
+  background: linear-gradient(90deg, #EDE9E3 25%, #F7F5F1 50%, #EDE9E3 75%);
+  background-size: 400px 100%;
+  animation: shimmer 1.6s infinite;
+  border-radius: 4px;
+}
+
+/* Button base */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s, opacity 0.15s;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.btn:active { opacity: 0.82; }
+
+.btn-primary {
+  background: #2A6F5C;
+  color: #FFFFFF;
+  border: none;
+  padding: 14px 24px;
+}
+.btn-primary:hover { background: #235d4c; }
+
+.btn-cta {
+  background: #E8B04B;
+  color: #1F2937;
+  border: none;
+  padding: 14px 24px;
+}
+.btn-cta:hover { background: #d99e38; }
+
+.btn-ghost {
+  background: transparent;
+  color: #6B7280;
+  border: 1.5px solid #E2DED8;
+  padding: 13px 24px;
+}
+.btn-ghost:hover { border-color: #C9C4BC; color: #1F2937; }
+
+/* Card */
+.card {
+  background: #FFFFFF;
+  border: 1px solid #E2DED8;
+  border-radius: 10px;
+}
+.card-tight {
+  background: #FFFFFF;
+  border: 1px solid #E2DED8;
+  border-radius: 6px;
+}
+
+/* Form input */
+.field {
+  width: 100%;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: #1F2937;
+  background: #FFFFFF;
+  border: 1.5px solid #E2DED8;
+  border-radius: 4px;
+  padding: 10px 12px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+.field:focus { border-color: #2A6F5C; }
+.field::placeholder { color: #9CA3AF; }
+
+/* Chip */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: 1.5px solid #E2DED8;
+  background: #FFFFFF;
+  color: #6B7280;
+  cursor: pointer;
+  transition: all 0.15s;
+  user-select: none;
+}
+.chip-active {
+  background: #EAF3F0;
+  border-color: #2A6F5C;
+  color: #2A6F5C;
+}
+
+/* Segment control */
+.seg-btn {
+  flex: 1;
+  padding: 9px 8px;
+  font-size: 13px;
+  font-weight: 500;
+  font-family: var(--font-sans);
+  text-align: center;
+  border: none;
+  background: transparent;
+  color: #9CA3AF;
+  cursor: pointer;
+  transition: all 0.15s;
+  border-radius: 3px;
+}
+.seg-btn-active {
+  background: #2A6F5C;
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+/* Section label */
+.section-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #9CA3AF;
+}
+
+/* Divider */
+.divider {
+  width: 100%;
+  height: 1px;
+  background: #E2DED8;
+}
+
+/* Badge */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 3px;
+}
+.badge-green  { background: #EAF3F0; color: #2A6F5C; }
+.badge-mustard { background: #FDF3E0; color: #C9932A; }
+.badge-gray   { background: #F3F4F6; color: #6B7280; }
+.badge-blue   { background: #EFF6FF; color: #2563EB; }

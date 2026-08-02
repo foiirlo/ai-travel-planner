@@ -1,0 +1,42 @@
+import type { SVGProps } from 'react'
+
+type P = SVGProps<SVGSVGElement> & { size?: number }
+const ico = (path: React.ReactNode, vb = '0 0 24 24') =>
+  ({ size = 16, ...p }: P) => (
+    <svg width={size} height={size} viewBox={vb} fill="none" strokeWidth={1.8} stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" {...p}>{path}</svg>
+  )
+
+export const IcoMapPin   = ico(<><path d="M12 2C8.69 2 6 4.69 6 8c0 4.5 6 12 6 12s6-7.5 6-12c0-3.31-2.69-6-6-6z"/><circle cx="12" cy="8" r="2.5" fill="currentColor" stroke="none"/></>)
+export const IcoCalendar = ico(<><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 9h18"/></>)
+export const IcoUsers    = ico(<><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></>)
+export const IcoUser     = ico(<><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></>)
+export const IcoWallet   = ico(<><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M16 12h.01"/><path d="M2 10h20"/></>)
+export const IcoStar     = ico(<><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="currentColor" stroke="none"/></>)
+export const IcoHotel    = ico(<><path d="M3 21V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v16"/><path d="M9 21V12h6v9"/><path d="M3 21h18"/><path d="M9 7h1m5 0h1M9 12h1"/></>)
+export const IcoCar      = ico(<><path d="M5 17H3a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1l2-4h12l2 4h1a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M1 10h22"/></>)
+export const IcoChevronD = ico(<><path d="M6 9l6 6 6-6"/></>)
+export const IcoChevronU = ico(<><path d="M18 15l-6-6-6 6"/></>)
+export const IcoChevronL = ico(<><path d="M15 18l-6-6 6-6"/></>)
+export const IcoArrowL   = ico(<><path d="M19 12H5M12 5l-7 7 7 7"/></>)
+export const IcoCheck    = ico(<><path d="M20 6L9 17l-5-5"/></>)
+export const IcoClock    = ico(<><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></>)
+export const IcoFork     = ico(<><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/></>)
+export const IcoCoffee   = ico(<><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8z"/><path d="M6 2v2m4-2v2m4-2v2"/></>)
+export const IcoCamera   = ico(<><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></>)
+export const IcoActivity = ico(<><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></>)
+export const IcoSun      = ico(<><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></>)
+export const IcoMoon     = ico(<><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></>)
+export const IcoSunrise  = ico(<><path d="M17 18a5 5 0 0 0-10 0"/><path d="M12 2v7"/><path d="M4.22 10.22l1.42 1.42M1 18h2M21 18h2M18.36 11.64l1.42-1.42M23 22H1M8 6l4-4 4 4"/></>)
+export const IcoBus      = ico(<><path d="M8 6v6M16 6v6M2 12h20M3 6h18a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-1M4 19H3a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1M9 19h6M4 19v2M20 19v2"/><circle cx="7" cy="19" r="1" fill="currentColor" stroke="none"/><circle cx="17" cy="19" r="1" fill="currentColor" stroke="none"/></>)
+export const IcoRefresh  = ico(<><path d="M23 4v6h-6"/><path d="M1 20v-6h6"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></>)
+export const IcoExtLink  = ico(<><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></>)
+export const IcoSearch   = ico(<><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></>)
+export const IcoMinus    = ico(<><path d="M5 12h14"/></>)
+export const IcoPlus     = ico(<><path d="M12 5v14M5 12h14"/></>)
+export const IcoHeart    = ico(<><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></>)
+export const IcoLeaf     = ico(<><path d="M2 22 16 8"/><path d="M16 8C16 8 22 2 22 2C22 2 22 8 16 8 10 8 4 14 2 22 4 14 10 8 16 8z"/></>)
+export const IcoShop     = ico(<><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></>)
+export const IcoSpa      = ico(<><path d="M12 22C6 22 2 17 2 12c0-1 3-8 10-8s10 7 10 8c0 5-4 10-10 10z"/><path d="M12 22V12"/><path d="M12 12C8 8 4 9 2 12"/><path d="M12 12c4-4 8-3 10 0"/></>)
+export const IcoLandmark = ico(<><path d="M3 22h18M6 18V11M10 18V11M14 18V11M18 18V11M12 2L2 7h20L12 2z"/></>)
+export const IcoAI       = ico(<><path d="M12 2a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4z"/><path d="M2 12h4M18 12h4M12 18v4M12 2V6"/><circle cx="6" cy="12" r="2"/><circle cx="18" cy="12" r="2"/><circle cx="12" cy="20" r="2"/></>)
+export const IcoPlane    = ico(<><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" fill="currentColor" stroke="none"/></>)

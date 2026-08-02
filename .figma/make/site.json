@@ -1,0 +1,10 @@
+{
+  "description": "Automatically generate personalized domestic travel itineraries based on user preferences to simplify trip planning and enhance travel experiences.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
